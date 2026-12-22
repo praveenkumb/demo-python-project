@@ -2,7 +2,7 @@ pipeline {
 	agent any 
 
 	environment {
-		IMAGE_NAME = "apoorvar12/python-img"
+		IMAGE_NAME = "praveen169/python-img"
 		TAG = "${BUILD_NUMBER}" 
 		FULL_IMAGE = "${IMAGE_NAME}:${TAG}"
 	}
