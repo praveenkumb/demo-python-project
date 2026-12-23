@@ -2,24 +2,24 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata:
-  name: python-app
+  name: nginx-app
 
 spec:
-  replicas: 2
+  replicas: 4
 
   selector:
     matchLabels:
-      app: python-app
+      app: nginx-app
 
   template:
     metadata:
       labels:
-        app: python-app
+        app: nginx-app
 
     spec:
       containers:
-        - name: python-container
-          image: praveen169/python-img:latest
+        - name: nginx-container
+          image: praveen169/nginx-img:latest
           imagePullPolicy: IfNotPresent
           ports:
-            - containerPort: 5000
+            - containerPort: 80
